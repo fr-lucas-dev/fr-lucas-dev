@@ -2,7 +2,7 @@
 
 **`Desenvolvedor em processo de aprendizagem`**
 
-Me chamo Francisco Lucas, tenho 19 anos. Concluí o ensino médio no hipocrates. Atualmente, estou cursando Engenharia de Software. Sou apaixonada por tecnologia e fiz esse Github para mostrar o que estou aprendendo e desenvolvendo, tanto com projetos propostos pela faculdade como projetos proprio.
+Me chamo Francisco Lucas, tenho 19 anos. Concluí o ensino médio no hipocrates. Atualmente, estou cursando Engenharia de Software. Sou apaixonado por tecnologia e fiz esse Github para mostrar o que estou aprendendo e desenvolvendo, tanto com projetos propostos pela faculdade como projetos proprio.
 
 ### Linguagens e Tecnologias
 
